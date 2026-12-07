@@ -1,16 +1,16 @@
 {
-  "news": "NEWS: A man dressed as Santa takes on a marathon piano playing challenge to... | Tehran is still bustling, but the cost of war is everywhere | ",
-  "leafs_news": "LEAFS NEWS: Gostisbehere scores power-play winner in OT to lift Hurricanes over M... | Anthem singer aces O Canada ahead of Maple Leafs-Flyers game after la... | ",
+  "news": "NEWS: Security experts warn criminals might be selecting homes to rob from... | Elderly male pedestrian struck in Markham collision | ",
+  "leafs_news": "LEAFS NEWS: Anthem singer aces O Canada ahead of Maple Leafs-Flyers game after la... | Anthem singer apologizes for botched O Canada lyrics at Leafs game ag... | ",
   "raptors_news": "RAPTORS NEWS: Tiger wraps up first tournament back with 3-over finish at Hero World... | ",
   "jays_news": "JAYS NEWS: Morejon's reliever record deal with Blue Jays includes deferred payme... | ",
-  "bills_news": "BILLS NEWS: Bills' Igbinosun has been one of NFL's best since giving up game-winn... | ",
+  "bills_news": "BILLS NEWS: Allen's struggles continue as Bills' winning streak is halted by Patr... | DeVito throws two TD passes, Patriots stuff Allen at goal line to pre... | ",
   "leafs_standings": "LEAFS 7TH ATLANTIC 11-15-5 27PTS | ",
-  "bills_schedule": "BILLS LAST: KC 10 @ BUF 13 | LIVE: BUF 0 @ NE 0 (2:16 - 4th) | ",
+  "bills_schedule": "BILLS LAST: BUF 24 @ NE 26 | NEXT: BUF @ GB 12/13 8:20PM | ",
   "bills_game": {
-    "id": "401873105",
-    "start": 1796592300,
-    "home": "NE",
-    "homeId": "17",
+    "id": "401873122",
+    "start": 1797211200,
+    "home": "GB",
+    "homeId": "9",
     "away": "BUF",
     "awayId": "2"
   }
