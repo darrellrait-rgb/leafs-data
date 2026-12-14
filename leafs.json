@@ -1,17 +1,17 @@
 {
-  "news": "NEWS: After AI movie flops in China, another heads to North American theatr... | Canada-U.S. trade talks stalled on auto, steel, aluminum: U.S. trade... | ",
-  "leafs_news": "LEAFS NEWS: Leafs' Danford set to make NHL debut tonight vs. Ducks | Tavares scores in overtime, Maple Leafs top Golden Knights | ",
+  "news": "NEWS: Merriam-Webster declares 'agency' its word of the year | Some Porter flights at Billy Bishop Airport will be taking off at Pea... | ",
+  "leafs_news": "LEAFS NEWS: 'Dream come true': Leafs rookie Danford picks up assist in NHL debut | Corrado on the Leafs losing close games, Danford's debut and why Akht... | ",
   "raptors_news": "RAPTORS NEWS: Thunder rally in fourth quarter to beat Raptors behind SGA's 32 points | Raptors take on reigning back-to-back MVP SGA, Thunder Sunday on TSN | ",
   "jays_news": "JAYS NEWS: Okamoto voted Blue Jays' best player and top rookie by Toronto baseba... | ",
-  "bills_news": "BILLS NEWS: Brown on Allen's struggles of late, importance of getting the #1 seed... | ",
-  "leafs_standings": "LEAFS 7TH ATLANTIC 12-16-5 29PTS | ",
-  "bills_schedule": "BILLS LAST: BUF 24 @ NE 26 | LIVE: BUF 0 @ GB 0 (9:33 - 1st) | ",
+  "bills_news": "BILLS NEWS: Dominik on the Bills' comeback win over the Packers, why the 49ers ar... | Allen puts on his cape to rescue Bills from familiar struggles | ",
+  "leafs_standings": "LEAFS 7TH ATLANTIC 12-17-5 29PTS | ",
+  "bills_schedule": "BILLS LAST: BUF 40 @ GB 37 | NEXT: CHI @ BUF 12/19 8:20PM | ",
   "bills_game": {
-    "id": "401873122",
-    "start": 1797211200,
-    "home": "GB",
-    "homeId": "9",
-    "away": "BUF",
-    "awayId": "2"
+    "id": "401873126",
+    "start": 1797729600,
+    "home": "BUF",
+    "homeId": "2",
+    "away": "CHI",
+    "awayId": "3"
   }
 }
