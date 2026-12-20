@@ -1,17 +1,17 @@
 {
-  "news": "NEWS: 'A trip of a lifetime': Ottawa Senators fans travel to Germany to che... | Iconic 1998 Michael Jordan patch card sells for record US$5.55M | ",
-  "leafs_news": "LEAFS NEWS: Raddysh, Paul reminisce ahead of matchup with Lightning, but keep foc... | Maple Leafs' defenceman Tanev upgraded to day-to-day | ",
-  "raptors_news": "RAPTORS NEWS: Raptors' Barnes (knee) remains out Sunday vs. Rockets | Raptors sign G Key to two-way contract | ",
+  "news": "NEWS: Canada to cover costs of CFB Wainwright firefighters' trauma care | Asking rents are falling across Canada - but tenants are paying more.... | ",
+  "leafs_news": "LEAFS NEWS: Kucherov, Hedman lead Lightning to win, hand Maple Leafs fourth strai... | Associate coach Daniel Alfredsson steps away from Leafs for personal... | ",
+  "raptors_news": "RAPTORS NEWS: Raptors' all-star Scottie Barnes has hyperextended knee; update expec... | ",
   "jays_news": "JAYS NEWS: Blue Jays minor league right-hander Jose Melo suspended 56 games for... | ",
-  "bills_news": "BILLS NEWS: Why the Bills traded for Moore ahead of the WR's crucial matchup vs.... | ",
-  "leafs_standings": "LEAFS 7TH ATLANTIC 12-18-6 30PTS | ",
-  "bills_schedule": "BILLS LAST: BUF 40 @ GB 37 | LIVE: CHI 0 @ BUF 0 (0:58 - 1st) | ",
+  "bills_news": "BILLS NEWS: Allen throws four TD passes as Bills clinch AFC East with win over Be... | Allen has four touchdown passes to carry Bills past Bears | ",
+  "leafs_standings": "LEAFS 7TH ATLANTIC 12-19-6 30PTS | ",
+  "bills_schedule": "BILLS LAST: CHI 28 @ BUF 34 | NEXT: BUF @ DEN 12/25 4:30PM | ",
   "bills_game": {
-    "id": "401873126",
-    "start": 1797729600,
-    "home": "BUF",
-    "homeId": "2",
-    "away": "CHI",
-    "awayId": "3"
+    "id": "401873142",
+    "start": 1798234200,
+    "home": "DEN",
+    "homeId": "7",
+    "away": "BUF",
+    "awayId": "2"
   }
 }
